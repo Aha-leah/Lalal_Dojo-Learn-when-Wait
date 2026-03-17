@@ -4,6 +4,8 @@
 
 Lalal Pixel Dojo 是一个 VS Code 扩展，它将那些无聊的 AI 等待时刻转变为引人入胜的复古风格打字游戏。在等待 AI 回复的同时练习你的打字技巧！
 
+![](/resources/Lalal.mov)
+
 ## ✨ 特性
 
 ### 🎮 核心游戏特性
